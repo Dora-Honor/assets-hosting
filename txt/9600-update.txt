@@ -1,0 +1,56 @@
+安全更新程序
+2026-10 适用于基于 x64 的系统的 Windows Server 2012 R2 月度安全质量汇总（KB5126836）
+https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows8.1-kb5126836-x64_8b26b788117d713ccabf03c0a4598fbce398a566.msu
+2026 - 适用于 Windows Server 2012 R2 的 10 服务堆栈更新，适合基于 x64 的系统 (KB5127356)
+https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows8.1-kb5127356-x64_1a80feffb6534ad2dff34cdda4e118a7cd387fa3.msu
+2021-08 适用于基于 x64 的系统的 Windows 8.1 月度安全质量汇总（KB5005076）	http://download.windowsupdate.com/d/msdownload/update/software/secu/2021/08/windows8.1-kb5005076-x64_7c7735fbc2bd8a7b92ee87b2de238844e768a7db.cab
+2021-适用于 Windows 8.1 的 04 服务堆栈更新，适合基于 x64 的系统 (KB5001403)	http://download.windowsupdate.com/d/msdownload/update/software/secu/2021/04/windows8.1-kb5001403-x64_562a891b2156e4618e427165b50e49d201e899b2.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3187754)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/09/windows8.1-kb3187754-v2-x64_22551461fcd0b64162143114ae5ab7f8e96aa743.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3178539)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/09/windows8.1-kb3178539-x64_d963288a62d98c87271d0d7b6055456bbd307c81.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3175024)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/08/windows8.1-kb3175024-x64_77a1e6f0b2c9c243f4e25e5edfcd98995ffdf330.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3161949)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/05/windows8.1-kb3161949-x64_ae8dcf9a49b52f13979cb45e8ce0ba34889c98c9.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3159398)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2016/05/windows8.1-kb3159398-x64_6e5eb79e13e00ce8311148b88bdbfe78706d5d70.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3155178)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2016/04/windows8.1-kb3155178-x64_0898a475e8bb5b8a0435ee4d27f8a650f13d283e.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3156059)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/04/windows8.1-kb3156059-x64_11d2d91d15a02d79779f46abd4137ff78373bc4c.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3146723)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/03/windows8.1-kb3146723-x64_a4bc61d3868546e9ad862b4fbd1f108534e05bf8.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3139914)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2016/02/windows8.1-kb3139914-x64_9f7dcf9091a8562409252c67893df3e90cd22b66.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3139398)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/02/windows8.1-kb3139398-x64_80ea83cef2429c5fdc9742c52f2933ed39b6089d.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3138962)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/02/windows8.1-kb3138962-x64_59645a7a0856ede2e3b4a1b637ab266feab18694.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3138910)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/02/windows8.1-kb3138910-x64_f0d2a6e4f8a5fb200765841c262ad274ed87acbc.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3126434)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/01/windows8.1-kb3126434-x64_af45c9c317c41e559388fde3c83d50edba5bd675.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3115858)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/01/windows8.1-kb3115858-x64_14c9efe23a1a186fa0c1c26163b5d14d5a96662d.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3126041)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/01/windows8.1-kb3126041-x64_91f5d3e77c59198fbd8ced41adf93688d7fe0de1.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3126593)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2016/01/windows8.1-kb3126593-x64_9e51aa19bcd15cc3c242abdf66f2c9a0bc2cfb1a.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3110329)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/12/windows8.1-kb3110329-x64_d684647aa6143ff34e428717a2afbf9dd2272804.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3109560)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/12/windows8.1-kb3109560-x64_37a21afb69159123703b6f8026adfb20ec7b0e55.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3109103)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/11/windows8.1-kb3109103-x64_ab8fd7330b6ad8781258f12d668c21b20f98d6b9.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3092601)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/10/windows8.1-kb3092601-x64_842c333d489ca201a01cbfe5dce6ad24218d94c6.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3102939)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/10/windows8.1-kb3102939-x64_0a8347473afddef3cfc794a6eaf170f91852a1c1.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3081320)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/10/windows8.1-kb3081320-x64_4494494bb01eb85db0ba22d531c11dca44ff05b8.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3086255)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/08/windows8.1-kb3086255-x64_1c97751fb6c946381f53cd0cf24b962a73faa0ca.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3084135)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/08/windows8.1-kb3084135-x64_1585fa1306b5b3d4b27895a8f6ec3cda87f3c75e.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3082089)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/08/windows8.1-kb3082089-x64_08cd5c63aabd9d1862197a057914b87f51a26cd8.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3076949)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/07/windows8.1-kb3076949-x64_358e1f8faf5b9778b7e65e6906236b9d3ae11445.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3071756)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/07/windows8.1-kb3071756-x64_a3914a24109577149a5eda07144fe736912ae0e4.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3046017)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/07/windows8.1-kb3046017-x64_6f80cae2289d25a37b2d06522245cad05921a33d.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3061512)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/06/windows8.1-kb3061512-x64_30db8b5b5239de797f4d7af64c9c57572a9faaa8.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3059317)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/05/windows8.1-kb3059317-x64_53d78356964c6fcbf78a6b4254574edbe36877b5.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3062760)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/05/windows8.1-kb3062760-x64_c76199a93e0de85c1898f128f2036b7d67de341c.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3045685)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/03/windows8.1-kb3045685-x64_b88ee2dca80420c21ed122772f0cba298082a6fe.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3045999)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/03/windows8.1-kb3045999-x64_0b7668d0cb45018b5fc0d3e894db839c43622a33.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3019978)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2015/01/windows8.1-kb3019978-x64_fd77f36d51e48efd80b4fb1b95c3b5425e707ab8.cab
+用于基于 x64 的系统的 Windows 8.1 安全更新程序 (KB3023266)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2015/01/windows8.1-kb3023266-x64_dad371a7f62293a764dd892d5ca0463e7f7e116e.cab
+用于基于 x64 的系统的 Windows 8.1 和 Windows Server 2012 R2 的 Microsoft .NET Framework 4.5.1 安全更新程序 (KB2894856)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2014/08/windows8.1-kb2894856-v2-x64_a361ef4cef6c490d624c3fb177b2137905e40c40.cab
+
+Feature Pack
+适用于 x64 位 Windows 8.1 的 Microsoft .NET Framework 4.8 (KB4486105)	http://download.windowsupdate.com/d/msdownload/update/software/ftpk/2019/12/windows8.1-kb4486105-x64_37c5e2669fbf4576b44a486fb94a926fc9f2cb5e.cab
+
+更新程序
+适用于 Windows 8.1（基于 x64 的系统）的 Microsoft 相机编解码包更新 (KB2899189)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/updt/2013/12/windows8.1-kb2899189-x64_6e49cf51ffa83ff8838defc91ccbca80c83031c8.cab
+
+关键更新程序
+用于基于 x64 的系统的 Windows 8.1 更新程序 (KB3077715)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/updt/2015/08/windows8.1-kb3077715-x64_8e8907287aeecc8f5ffaccbd7a6f4f524e9bb472.cab
+用于基于 x64 的系统的 Windows 8.1 更新程序 (KB3042085)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/updt/2015/03/windows8.1-kb3042085-v2-x64_9725d71fda1802bf665eec90793145b67862e734.cab
+用于基于 x64 的系统的 Windows 8.1 更新程序 (KB3031044)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2015/01/windows8.1-kb3031044-x64_8afe55f3a192415b52f33379a63635805b5ca686.cab
+用于基于 x64 的系统的 Windows 8.1 更新程序 (KB3008242)	http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2014/11/windows8.1-kb3008242-x64_8562fb868383e98b725cdeff52b590f5125c5081.cab
+用于基于 x64 的系统的 Windows 8.1 更新程序 (KB2994290)	http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/crup/2014/12/windows8.1-kb2994290-x64_3144b81a849a442dccc0063e8da85e86266dadf1.cab
